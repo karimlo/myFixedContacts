@@ -1,0 +1,81 @@
+/* Frontend Styles */
+
+.mfc-contacts-container {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 9999;
+    bottom: var(--mfc-bottom-position, 40%);
+    transform: translateY(50%);
+}
+
+.mfc-contacts-container[data-position="right"] {
+    right: var(--mfc-distance, 20px);
+}
+
+.mfc-contacts-container[data-position="left"] {
+    left: var(--mfc-distance, 20px);
+}
+
+.mfc-contact-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: var(--mfc-bg-color, #667eea);
+    color: var(--mfc-icon-color, #ffffff);
+    border: 2px solid var(--mfc-border-color, #667eea);
+    border-radius: var(--mfc-border-radius, 50px);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: var(--mfc-box-shadow, 0 4px 15px rgba(0, 0, 0, 0.2));
+    font-size: var(--mfc-icon-size, 24px);
+}
+
+.mfc-contact-link:hover {
+    background-color: var(--mfc-hover-bg-color, #764ba2);
+    color: var(--mfc-hover-icon-color, #ffffff);
+    font-size: var(--mfc-hover-icon-size, 24px);
+    box-shadow: var(--mfc-hover-box-shadow, 0 6px 20px rgba(0, 0, 0, 0.3));
+    transform: scale(1.1);
+}
+
+.mfc-contact-link:active {
+    transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .mfc-contacts-container {
+        gap: 10px;
+    }
+    
+    .mfc-contact-link {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mfc-contacts-container {
+        gap: 8px;
+    }
+    
+    .mfc-contact-link {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    
+    .mfc-contacts-container[data-position="right"] {
+        right: 10px;
+    }
+    
+    .mfc-contacts-container[data-position="left"] {
+        left: 10px;
+    }
+}
+

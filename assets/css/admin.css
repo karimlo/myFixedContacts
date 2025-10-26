@@ -1,0 +1,243 @@
+/* Admin Styles */
+
+.mfc-admin-wrap {
+    max-width: 900px;
+    margin: 20px 0;
+}
+
+.mfc-settings-container {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.mfc-settings-section {
+    margin-bottom: 30px;
+}
+
+.mfc-settings-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #0073aa;
+}
+
+/* Contact Items */
+.mfc-contacts-list {
+    margin: 20px 0;
+}
+
+.mfc-contact-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.mfc-contact-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.mfc-contact-title {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.mfc-contact-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.mfc-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.mfc-field label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.mfc-field input,
+.mfc-field select {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.mfc-field input:focus,
+.mfc-field select:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+}
+
+/* Icon Selector */
+.mfc-icon-selector {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.mfc-icon-picker-btn {
+    flex: 1;
+}
+
+.mfc-icon-preview {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background: #f5f5f5;
+    font-size: 20px;
+}
+
+.mfc-icon-preview i {
+    color: #0073aa;
+}
+
+/* Modal */
+.mfc-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+
+.mfc-modal-content {
+    background: #fff;
+    border-radius: 4px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.mfc-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.mfc-modal-header h2 {
+    margin: 0;
+}
+
+.mfc-modal-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mfc-modal-close:hover {
+    color: #000;
+}
+
+.mfc-modal-body {
+    padding: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+#mfc-icon-search {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+#mfc-icons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 10px;
+}
+
+.mfc-icon-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #f9f9f9;
+}
+
+.mfc-icon-option:hover {
+    background: #f0f0f0;
+    border-color: #0073aa;
+}
+
+.mfc-icon-option i {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #0073aa;
+}
+
+.mfc-icon-option span {
+    font-size: 11px;
+    text-align: center;
+    word-break: break-word;
+}
+
+/* Buttons */
+#mfc-add-contact {
+    margin-top: 15px;
+}
+
+.mfc-remove-contact {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+
+.mfc-remove-contact:hover {
+    background-color: #c82333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .mfc-contact-fields {
+        grid-template-columns: 1fr;
+    }
+    
+    #mfc-icons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    }
+}
+
